@@ -1,0 +1,46 @@
+{
+  "name": "lead-factory",
+  "version": "1.0.0",
+  "description": "Autonomous Lead Factory - Cold Calling & WhatsApp outreach pipeline",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "node dist/scripts/migrate.js",
+    "queue:dashboard": "tsx src/scripts/bull-dashboard.ts",
+    "lint": "eslint src/ --ext .ts",
+    "test": "vitest"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "bullmq": "^5.12.0",
+    "fastify": "^4.28.0",
+    "@fastify/cors": "^9.0.1",
+    "@fastify/rate-limit": "^9.1.0",
+    "ioredis": "^5.4.1",
+    "libphonenumber-js": "^1.11.0",
+    "axios": "^1.7.0",
+    "pino": "^9.3.0",
+    "pino-pretty": "^11.2.0",
+    "zod": "^3.23.0",
+    "dotenv": "^16.4.0",
+    "cron": "^3.1.0",
+    "p-retry": "^6.2.0",
+    "p-queue": "^8.0.1",
+    "nanoid": "^5.0.7",
+    "date-fns": "^3.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "@types/node": "^20.14.0",
+    "vitest": "^2.0.0",
+    "eslint": "^9.7.0",
+    "@typescript-eslint/eslint-plugin": "^7.16.0",
+    "@typescript-eslint/parser": "^7.16.0"
+  }
+}
